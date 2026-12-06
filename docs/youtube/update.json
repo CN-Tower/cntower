@@ -2,29 +2,17 @@
   "patchs": [
     {
       "on": true,
-      "v": "0.1.1",
-      "bc": 1000,
-      "b": "0~10",
-      "sv": "",
-      "ev": "",
-      "wl": "",
-      "bl": "",
-      "uw": "",
-      "um": "",
-      "ul": ""
-    },
-    {
-      "on": true,
       "v": "0.1.0",
       "bc": 1000,
-      "b": "0~10",
+      "b": "0~999",
+      "s": "4dfeea8d",
       "sv": "",
       "ev": "",
       "wl": "",
       "bl": "",
-      "uw": "",
-      "um": "",
-      "ul": ""
+      "uw": "https://github.com/CN-Tower/youtube-desktop/releases/download/v0.1.0/update-win-v0.1.0.zip",
+      "um": "https://github.com/CN-Tower/youtube-desktop/releases/download/v0.1.0/update-mac-v0.1.0.zip",
+      "ul": "https://github.com/CN-Tower/youtube-desktop/releases/download/v0.1.0/update-linux-v0.1.0.zip"
     }
   ]
 }
