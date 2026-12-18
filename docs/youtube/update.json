@@ -2,6 +2,20 @@
   "patchs": [
     {
       "on": true,
+      "v": "1.0.2",
+      "bc": 1000,
+      "b": "0~999",
+      "s": "4dfeea8d",
+      "sv": "",
+      "ev": "",
+      "wl": "",
+      "bl": "",
+      "uw": "https://github.com/CN-Tower/youtube-desktop/releases/download/v1.0.2/update-win-v1.0.2.zip",
+      "um": "https://github.com/CN-Tower/youtube-desktop/releases/download/v1.0.2/update-mac-v1.0.2.zip",
+      "ul": "https://github.com/CN-Tower/youtube-desktop/releases/download/v1.0.2/update-linux-v1.0.2.zip"
+    },
+    {
+      "on": true,
       "v": "1.0.1",
       "bc": 1000,
       "b": "0~999",
@@ -27,20 +41,6 @@
       "uw": "https://github.com/CN-Tower/youtube-desktop/releases/download/v0.1.3/update-win-v0.1.3.zip",
       "um": "https://github.com/CN-Tower/youtube-desktop/releases/download/v0.1.3/update-mac-v0.1.3.zip",
       "ul": "https://github.com/CN-Tower/youtube-desktop/releases/download/v0.1.3/update-linux-v0.1.3.zip"
-    },
-    {
-      "on": true,
-      "v": "0.1.2",
-      "bc": 1000,
-      "b": "0~999",
-      "s": "4dfeea8d",
-      "sv": "",
-      "ev": "",
-      "wl": "",
-      "bl": "",
-      "uw": "https://github.com/CN-Tower/youtube-desktop/releases/download/v0.1.2/update-win-v0.1.2.zip",
-      "um": "https://github.com/CN-Tower/youtube-desktop/releases/download/v0.1.2/update-mac-v0.1.2.zip",
-      "ul": "https://github.com/CN-Tower/youtube-desktop/releases/download/v0.1.2/update-linux-v0.1.2.zip"
     }
   ]
 }
